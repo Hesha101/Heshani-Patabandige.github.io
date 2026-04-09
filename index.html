@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HESHANI PATABENDIGE | EXECUTIVE PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@200;400;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #d4af37;
+            --text-main: #ffffff;
+            --text-dim: #94a3b8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text-main); line-height: 1.6; }
+
+        /* --- Navigation Bar (අලුතින් එකතු කරන ලදී) --- */
+        nav {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            display: flex;
+            justify-content: flex-end; /* දකුණු පැත්තට වන ලෙස */
+            padding: 25px 8%;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 0.8rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            opacity: 0.7;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent);
+            opacity: 1;
+        }
+
+        /* --- Full View Hero --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #111 0%, #050505 100%);
+            padding: 20px;
+        }
+
+        .profile-container {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .profile-img {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            border: 3px solid var(--accent);
+            object-fit: cover;
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.15);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3.2rem;
+            letter-spacing: 12px; 
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            background: linear-gradient(to right, #fff, var(--accent), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 0.95rem;
+            letter-spacing: 6px;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            font-weight: 300;
+        }
+
+        /* --- Sections --- */
+        section { padding: 100px 15%; }
+        .section-title { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--accent); margin-bottom: 50px; letter-spacing: 4px; }
+
+        .main-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
+
+        .card {
+            background: rgba(255,255,255,0.02);
+            padding: 40px;
+            border-radius: 4px;
+            border-left: 2px solid var(--accent);
+            transition: 0.4s;
+        }
+
+        .card:hover { background: rgba(212, 175, 55, 0.05); transform: translateY(-5px); }
+
+        .date { color: var(--accent); font-weight: 800; font-size: 0.75rem; margin-bottom: 15px; display: block; }
+        .card h3 { font-size: 1.4rem; margin-bottom: 15px; letter-spacing: 1px; }
+        .card p { font-size: 0.95rem; color: var(--text-dim); }
+
+        /* --- Footer & Links --- */
+        footer {
+            background: #000;
+            padding: 80px 15%;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .btn-container { display: flex; justify-content: center; gap: 25px; margin-top: 40px; flex-wrap: wrap; }
+        
+        .contact-btn {
+            text-decoration: none;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            padding: 12px 35px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.4s;
+        }
+
+        .contact-btn:hover { background: var(--accent); color: #000; box-shadow: 0 0 30px var(--accent); }
+
+        @media (max-width: 768px) {
+            nav { justify-content: center; padding: 15px; }
+            nav ul { gap: 20px; }
+            .hero h1 { font-size: 2.2rem; letter-spacing: 6px; }
+            .profile-img { width: 180px; height: 180px; }
+            section { padding: 60px 10%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="profile-container">
+            <img src="profilepic.png" alt="HESHANI PATABENDIGE" class="profile-img">
+        </div>
+        <h1>HESHANI<br>PATABENDIGE</h1>
+        <p>Associate DevOps Engineer</p>
+    </section>
+
+    <section id="experience">
+        <h2 class="section-title">Professional Expertise</h2>
+        <div class="main-grid">
+            <div class="card">
+                <span class="date">6 MONTHS INTERNSHIP</span>
+                <h3>DevOps Engineer Intern</h3>
+                <h4 style="color: var(--text-dim); margin-bottom: 15px; font-weight: 400;">Arimac Lanka</h4>
+                <p>Strategic monitoring with Grafana and container orchestration via Docker Compose. Maintaining operational excellence.</p>
+            </div>
+            <div class="card">
+                <span class="date">6 MONTHS INTERNSHIP</span>
+                <h3>IT Support Assistant</h3>
+                <h4 style="color: var(--text-dim); margin-bottom: 15px; font-weight: 400;">Regional Development Bank</h4>
+                <p>Managed critical network infrastructure and generated high-level system recovery reports.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" style="background: #080808;">
+        <h2 class="section-title">Technical Legacy</h2>
+        <div class="main-grid">
+            <div class="card">
+                <h3>Veterinary Management System</h3>
+                <p>Full-scale architecture in C# and SQL Server. Accredited with a B+ pass for technical proficiency.</p>
+            </div>
+            <div class="card">
+                <h3>Learning Management System</h3>
+                <p>Ongoing development of an advanced Student Response System (SRS) for enterprise academic use.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2 class="section-title" style="margin-bottom: 20px;">Establish Connection</h2>
+        <div class="btn-container">
+            <a href="https://www.linkedin.com/in/hesha-patabendige-012769222" target="_blank" class="contact-btn">LinkedIn</a>
+            <a href="https://wa.me/94777980378" target="_blank" class="contact-btn">WhatsApp</a>
+        </div>
+        <div style="margin-top: 40px; color: var(--accent); letter-spacing: 2px; font-size: 0.85rem;">
+            <p>+94 777 980 378 | patabandigeheshani@gmail.com</p>
+        </div>
+        <p style="margin-top: 60px; font-size: 0.7rem; opacity: 0.2; letter-spacing: 4px;">HESHANI PATABENDIGE &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
