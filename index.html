@@ -1,223 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HESHANI PATABENDIGE | EXECUTIVE PORTFOLIO</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@200;400;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #050505;
-            --accent: #d4af37;
-            --text-main: #ffffff;
-            --text-dim: #94a3b8;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text-main); line-height: 1.6; }
-
-        /* --- Navigation Bar (අලුතින් එකතු කරන ලදී) --- */
-        nav {
-            position: fixed;
-            top: 0;
-            right: 0;
-            width: 100%;
-            display: flex;
-            justify-content: flex-end; /* දකුණු පැත්තට වන ලෙස */
-            padding: 25px 8%;
-            background: rgba(5, 5, 5, 0.8);
-            backdrop-filter: blur(10px);
-            z-index: 1000;
-        }
-
-        nav ul {
-            display: flex;
-            gap: 40px;
-            list-style: none;
-        }
-
-        nav ul li a {
-            text-decoration: none;
-            color: var(--text-main);
-            font-size: 0.8rem;
-            font-weight: 400;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            transition: 0.3s;
-            opacity: 0.7;
-        }
-
-        nav ul li a:hover {
-            color: var(--accent);
-            opacity: 1;
-        }
-
-        /* --- Full View Hero --- */
-        .hero {
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            background: radial-gradient(circle at center, #111 0%, #050505 100%);
-            padding: 20px;
-        }
-
-        .profile-container {
-            margin-bottom: 40px;
-            position: relative;
-        }
-
-        .profile-img {
-            width: 230px;
-            height: 230px;
-            border-radius: 50%;
-            border: 3px solid var(--accent);
-            object-fit: cover;
-            box-shadow: 0 0 50px rgba(212, 175, 55, 0.15);
-            animation: float 6s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-12px); }
-        }
-
-        .hero h1 {
-            font-family: 'Cinzel', serif;
-            font-size: 3.2rem;
-            letter-spacing: 12px; 
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            background: linear-gradient(to right, #fff, var(--accent), #fff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            line-height: 1.2;
-        }
-
-        .hero p {
-            font-size: 0.95rem;
-            letter-spacing: 6px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            font-weight: 300;
-        }
-
-        /* --- Sections --- */
-        section { padding: 100px 15%; }
-        .section-title { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--accent); margin-bottom: 50px; letter-spacing: 4px; }
-
-        .main-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
-
-        .card {
-            background: rgba(255,255,255,0.02);
-            padding: 40px;
-            border-radius: 4px;
-            border-left: 2px solid var(--accent);
-            transition: 0.4s;
-        }
-
-        .card:hover { background: rgba(212, 175, 55, 0.05); transform: translateY(-5px); }
-
-        .date { color: var(--accent); font-weight: 800; font-size: 0.75rem; margin-bottom: 15px; display: block; }
-        .card h3 { font-size: 1.4rem; margin-bottom: 15px; letter-spacing: 1px; }
-        .card p { font-size: 0.95rem; color: var(--text-dim); }
-
-        /* --- Footer & Links --- */
-        footer {
-            background: #000;
-            padding: 80px 15%;
-            text-align: center;
-            border-top: 1px solid rgba(212, 175, 55, 0.1);
-        }
-
-        .btn-container { display: flex; justify-content: center; gap: 25px; margin-top: 40px; flex-wrap: wrap; }
-        
-        .contact-btn {
-            text-decoration: none;
-            color: var(--accent);
-            border: 1px solid var(--accent);
-            padding: 12px 35px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            transition: 0.4s;
-        }
-
-        .contact-btn:hover { background: var(--accent); color: #000; box-shadow: 0 0 30px var(--accent); }
-
-        @media (max-width: 768px) {
-            nav { justify-content: center; padding: 15px; }
-            nav ul { gap: 20px; }
-            .hero h1 { font-size: 2.2rem; letter-spacing: 6px; }
-            .profile-img { width: 180px; height: 180px; }
-            section { padding: 60px 10%; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Heshani Patabandige | Portfolio</title>
+  <meta name="description" content="Heshani Patabandige, Los Angeles, California. Business analytics, database reporting, project management, banking operations and IT."/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-
+  <header>
+    <h1>Heshani Patabandige</h1>
+    <p class="role">Business Analytics | Database Reporting | Project Management | Operations</p>
+    <p>Van Nuys, Los Angeles, California | U.S. Permanent Resident</p>
+    <p class="contact">
+      <a href="mailto:patabandigeheshani@gmail.com">patabandigeheshani@gmail.com</a> |
+      <a href="tel:+18186909563">+1 818 690 9563</a>
+    </p>
     <nav>
-        <ul>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+      <a href="#summary">Summary</a>
+      <a href="#analytics">Analytics and Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
     </nav>
+  </header>
 
-    <section class="hero">
-        <div class="profile-container">
-            <img src="profilepic.png" alt="HESHANI PATABENDIGE" class="profile-img">
-        </div>
-        <h1>HESHANI<br>PATABENDIGE</h1>
-        <p>Associate DevOps Engineer</p>
+  <main>
+    <section id="summary">
+      <h2>Summary</h2>
+      <p>Detail oriented operations professional with experience in banking, business analytics, database reporting and project management. I turn raw data into clear reports that help managers make decisions, keep records accurate and complete, and keep projects and teams on schedule. My background in the banking sector taught me to handle confidential information carefully and to work accurately under daily deadlines, and my IT experience means I learn new business systems quickly. Now based in Los Angeles, I am looking to bring these strengths to a business operations team.</p>
+    </section>
+
+    <section id="analytics">
+      <h2>Business Analytics and Project Management</h2>
+
+      <h3>Business and Database Analytics</h3>
+      <ul>
+        <li>Produced daily loan and recovery reports in Microsoft Excel that bank management used to track performance and follow up on overdue accounts.</li>
+        <li>Wrote SQL queries to pull, filter, join and summarize business data from relational databases.</li>
+        <li>Analyzed data with Excel formulas and pivot tables to spot trends, totals and discrepancies.</li>
+        <li>Reconciled records between systems and reports, tracking down missing or incorrect information and fixing it.</li>
+        <li>Built dashboards in Grafana to track key metrics and flag problems early.</li>
+      </ul>
+
+      <h3>Project Management</h3>
+      <ul>
+        <li>Planned and tracked tasks, deadlines and releases, keeping work moving on schedule across several teams.</li>
+        <li>Prepared regular status reports for management and kept clear documentation of decisions and changes.</li>
+        <li>Coordinated with coworkers and stakeholders to collect requirements, set priorities and solve problems.</li>
+        <li>Took university projects from requirements through design, build and delivery.</li>
+        <li>Trained and guided new team members on procedures and tools.</li>
+      </ul>
     </section>
 
     <section id="experience">
-        <h2 class="section-title">Professional Expertise</h2>
-        <div class="main-grid">
-            <div class="card">
-                <span class="date">6 MONTHS INTERNSHIP</span>
-                <h3>DevOps Engineer Intern</h3>
-                <h4 style="color: var(--text-dim); margin-bottom: 15px; font-weight: 400;">Arimac Lanka</h4>
-                <p>Strategic monitoring with Grafana and container orchestration via Docker Compose. Maintaining operational excellence.</p>
-            </div>
-            <div class="card">
-                <span class="date">6 MONTHS INTERNSHIP</span>
-                <h3>IT Support Assistant</h3>
-                <h4 style="color: var(--text-dim); margin-bottom: 15px; font-weight: 400;">Regional Development Bank</h4>
-                <p>Managed critical network infrastructure and generated high-level system recovery reports.</p>
-            </div>
-        </div>
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <h3>Associate DevOps Engineer | eSupport, Sri Lanka</h3>
+        <p class="date">Dec 2025 to Oct 2026</p>
+        <ul>
+          <li>Built, maintained and troubleshot CI/CD pipelines with GitHub Actions and Jenkins for regular application releases.</li>
+          <li>Containerized applications with Docker and Docker Compose, and managed deployments and updates across environments.</li>
+          <li>Managed AWS resources including EC2, S3 and IAM, following access control and security best practices.</li>
+          <li>Monitored system health with Grafana, Prometheus and CloudWatch, set up alerts and responded to incidents.</li>
+          <li>Automated routine tasks with Bash and Python scripts, saving time on manual work.</li>
+          <li>Kept records of deployments, system changes and support tickets accurate, and prepared status reports for management.</li>
+          <li>Guided new team members on tools, procedures and documentation standards.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>DevOps Engineer Intern | Arimac Lanka, Colombo</h3>
+        <p class="date">Jul 2024 to Jan 2025</p>
+        <ul>
+          <li>Supported daily operations to keep systems stable, available and performing well.</li>
+          <li>Monitored system metrics and application health in Grafana, flagging issues before they affected users.</li>
+          <li>Set up and managed multi container applications with Docker Compose.</li>
+          <li>Assisted with application deployments and updates.</li>
+          <li>Troubleshot and resolved issues in the CI/CD pipeline.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>IT Support Trainee | Regional Development Bank, Ampara</h3>
+        <p class="date">Sep 2018 to Apr 2019</p>
+        <ul>
+          <li>Provided help desk support to branch staff, resolving hardware, software and login issues in person and by phone.</li>
+          <li>Maintained the network setup and supported internal banking systems, including user accounts and access permissions.</li>
+          <li>Generated daily Non Performing (NP) loan and recovery reports in Microsoft Excel for management.</li>
+          <li>Scheduled meetings, appointments and travel arrangements.</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="projects" style="background: #080808;">
-        <h2 class="section-title">Technical Legacy</h2>
-        <div class="main-grid">
-            <div class="card">
-                <h3>Veterinary Management System</h3>
-                <p>Full-scale architecture in C# and SQL Server. Accredited with a B+ pass for technical proficiency.</p>
-            </div>
-            <div class="card">
-                <h3>Learning Management System</h3>
-                <p>Ongoing development of an advanced Student Response System (SRS) for enterprise academic use.</p>
-            </div>
-        </div>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul class="skills">
+        <li><strong>Business Analytics:</strong> Excel (formulas, pivot tables, charts), data analysis, reporting, data reconciliation, dashboards</li>
+        <li><strong>Databases:</strong> SQL queries and reporting, relational database design, data management</li>
+        <li><strong>Project Management:</strong> planning, task and deadline tracking, status reporting, stakeholder communication, documentation</li>
+        <li><strong>Business Operations:</strong> data entry, record keeping, auditing documents, confidentiality, customer service</li>
+        <li><strong>Cloud (AWS):</strong> EC2, S3, IAM, VPC, CloudWatch, RDS, Lambda basics, Elastic Load Balancing, AWS CLI</li>
+        <li><strong>DevOps and CI/CD:</strong> Docker, Docker Compose, Kubernetes basics, Jenkins, GitHub Actions, Git and GitHub</li>
+        <li><strong>Infrastructure as Code:</strong> Terraform basics, Ansible basics, YAML</li>
+        <li><strong>Monitoring:</strong> Grafana, Prometheus, CloudWatch, log analysis, alerting</li>
+        <li><strong>Scripting and Programming:</strong> Python, Bash, C#, Java, JavaScript, SQL</li>
+        <li><strong>Operating Systems and Web:</strong> Linux (Ubuntu), Windows 10/11, Windows Server basics, Nginx, Apache</li>
+        <li><strong>Networking:</strong> TCP/IP, DNS, DHCP, SSH, firewalls, LAN and Wi Fi setup</li>
+        <li><strong>IT Support:</strong> hardware and software troubleshooting, user accounts, ticketing, remote support</li>
+        <li><strong>Microsoft 365:</strong> Excel (formulas, pivot tables), Word, Outlook, Teams, SharePoint, Active Directory basics</li>
+      </ul>
+
+      <h3>Competencies</h3>
+      <ul class="tags">
+        <li>Business Analytics</li>
+        <li>Database Reporting</li>
+        <li>Project Management</li>
+        <li>Attention to Detail</li>
+        <li>System Administration</li>
+        <li>Application Deployment</li>
+        <li>System Troubleshooting</li>
+        <li>Data Management</li>
+        <li>Documentation</li>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Effective Communication</li>
+      </ul>
     </section>
 
-    <footer id="contact">
-        <h2 class="section-title" style="margin-bottom: 20px;">Establish Connection</h2>
-        <div class="btn-container">
-            <a href="https://www.linkedin.com/in/hesha-patabendige-012769222" target="_blank" class="contact-btn">LinkedIn</a>
-            <a href="https://wa.me/94777980378" target="_blank" class="contact-btn">WhatsApp</a>
-        </div>
-        <div style="margin-top: 40px; color: var(--accent); letter-spacing: 2px; font-size: 0.85rem;">
-            <p>+94 777 980 378 | patabandigeheshani@gmail.com</p>
-        </div>
-        <p style="margin-top: 60px; font-size: 0.7rem; opacity: 0.2; letter-spacing: 4px;">HESHANI PATABENDIGE &copy; 2026</p>
-    </footer>
+    <section id="projects">
+      <h2>Projects</h2>
 
+      <div class="project">
+        <h3>DepotTrace System</h3>
+        <p class="date">2026, in progress</p>
+        <ul>
+          <li>Designing and building a depot tracking system as an ongoing university project.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Learning Management System</h3>
+        <p class="date">2025</p>
+        <ul>
+          <li>Built a learning management application in C# with a SQL database for course and user management.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Veterinary Management System</h3>
+        <p class="date">2024</p>
+        <ul>
+          <li>Developed a full veterinary clinic management system in C# and SQL, covering records, appointments and data storage.</li>
+          <li>Received a B+ pass for the project.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Information Technology</strong><br/>University of Moratuwa, Sri Lanka | 2022 to May 2027 (expected)</p>
+      <p><strong>NVQ Level 3, Information and Communication Technology</strong><br/>Sri Lanka | 2018 to 2019</p>
+
+      <h3>Courses and Certifications</h3>
+      <ul>
+        <li>AWS Cloud Course</li>
+        <li>Introduction to DevOps Engineering</li>
+      </ul>
+    </section>
+
+    <section id="activities">
+      <h2>Activities</h2>
+      <ul>
+        <li>Active Member, Coding Club, University of Moratuwa: competed in hackathons and team coding competitions.</li>
+        <li>Tech Volunteer: helped organize and coordinate university technology events and workshops.</li>
+      </ul>
+    </section>
+
+    <section id="references">
+      <h2>References</h2>
+      <p>Available on request.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Heshani Patabandige</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
